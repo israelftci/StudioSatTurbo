@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>English</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundlePackageType</key>
+	<string>BNDL</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<!-- Modificado por Israel Torres
+	     El día 27/11/2026 11:22
+	     alientostd@gmail.com -->
+	<key>CFBundleVersion</key>
+	<string>1.1.2</string>
+	<key>AudioComponents</key>
+	<array>
+		<dict>
+			<key>factoryFunction</key>
+			<string>AUWrapperFactory</string>
+			<key>description</key>
+			<string>Studio Sat Turbo</string>
+			<key>manufacturer</key>
+			<string>Alst</string>
+			<key>name</key>
+			<string>Aliento Studio: Studio Sat Turbo</string>
+			<key>subtype</key>
+			<string>AS8T</string>
+			<key>type</key>
+			<string>aufx</string>
+			<!-- Modificado por Israel Torres
+			     El día 27/11/2026 11:22
+			     alientostd@gmail.com -->
+			<key>version</key>
+			<integer>65794</integer>
+		</dict>
+	</array>
+	<key>AudioUnit SupportedNumChannels</key>
+	<array>
+		<dict>
+			<key>Outputs</key>
+			<string>2</string>
+			<key>Inputs</key>
+			<string>2</string>
+		</dict>
+	</array>
+</dict>
+</plist>
